@@ -6,7 +6,7 @@ slug: core-standard-spec
 type: specification.core
 status: draft
 created_at: 2026-12-24
-updated_at: 2026-12-24
+updated_at: 2026-12-25
 owners:
   - period-labs
 relations: []
@@ -38,7 +38,10 @@ The deciding principle is the reason. A design decision MUST be traceable to a r
 
 A name MUST express why the thing exists, not its current value or appearance.
 
-Test: change the value. If the name becomes false, the name is wrong. `red` fails; `danger` passes.
+A name MUST pass both tests:
+
+1. Change the value. The name must still be true. `red` fails; `primary` passes.
+2. Point at the thing that carries the name and say "this is X". The sentence must be true. For a delete button, `danger` fails, because the danger lies in what follows, not in the button; `primary` passes when the button is the primary one.
 
 ### CS-03 A Core makes a model executable
 

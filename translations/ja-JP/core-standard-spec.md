@@ -3,7 +3,7 @@ pdm_translation: "0.1"
 translation_of: core-standard-spec
 locale: ja-JP
 canonical_file: docs/core-standard-spec.md
-canonical_updated_at: 2026-12-24
+canonical_updated_at: 2026-12-25
 ---
 
 # Core Standard 仕様
@@ -34,7 +34,10 @@ Coreに適用します。Coreとは、論理仕様と、少なくとも1つの�
 
 名前は、現在の値や見た目ではなく、それが存在する理由を表さなければなりません。
 
-判定：値を変えてみて、名前が嘘になるなら、その名前は誤りです。`red`は不合格、`danger`は合格です。
+名前は、次の2つの判定の両方に合格しなければなりません。
+
+1. 値を変えても、名前が真のままであること。`red`は不合格、`primary`は合格です。
+2. その名前が付いているものを指して「これは◯◯である」と言い、真になること。削除ボタンの`danger`は不合格です。危険なのはボタンではなく、その先で起きることだからです。`primary`は、それが第一のボタンなら合格です。
 
 ### CS-03 Coreはモデルを実行可能にする
 
