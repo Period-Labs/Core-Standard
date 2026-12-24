@@ -67,6 +67,8 @@ A Core SHOULD NOT depend on another Core. The consumer combines them. An excepti
 
 If existing standards are sufficient, a Core MUST NOT be created. The same applies to every concept inside a Core.
 
+Test: if one party did this differently, would the parties disagree about the result? If so, they need a shared contract, and a Core may be justified. If not, it is a tool. A tool may be useful to many and still need no Core; a library or a Kit is enough.
+
 ### CS-09 Versions are separate
 
 The specification and each implementation MUST be versioned separately. An implementation MUST state the specification version it conforms to.
