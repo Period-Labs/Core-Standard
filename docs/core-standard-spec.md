@@ -63,6 +63,8 @@ Conformance MUST be checked against the specification, not against the behavior 
 
 A Core SHOULD NOT depend on another Core. The consumer combines them. An exception MUST state its reason.
 
+A Core and its reference implementation MUST NOT require a Kit. An example, which plays the part of a consumer, MAY use one. An example that has no need for a Kit SHOULD NOT include it.
+
 ### CS-08 No Core without need
 
 If existing standards are sufficient, a Core MUST NOT be created. The same applies to every concept inside a Core.
